@@ -196,3 +196,4 @@ drf-spectacular-sidecar==2024.12.1
 
 # Security enhancements
 django-ratelimit==4.1.0
+-e ..
